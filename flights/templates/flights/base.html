@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}Vuelos{% endblock %}</title>
+  <style>
+    .blue { color: blue; }
+    .bold { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="{% url 'flights:create' %}">Registrar vuelos</a>
+    <a href="{% url 'flights:list' %}">Listar vuelos</a>
+    <a href="{% url 'flights:stats' %}">Estadísticas de vuelos</a>
+  </nav>
+  <hr>
+  {% block content %}{% endblock %}
+</body>
+</html>
